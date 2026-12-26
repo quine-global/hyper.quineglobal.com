@@ -7,7 +7,7 @@ require (
 	golang.org/x/sync v0.25.0
 	maragu.dev/env v0.2.0
 	maragu.dev/gomponents v1.4.0
-	maragu.dev/httph v0.3.3
+	maragu.dev/httph v0.4.1
 	maragu.dev/is v0.3.1
 )
 
